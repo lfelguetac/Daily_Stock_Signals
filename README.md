@@ -1,18 +1,20 @@
-# Señales — 2026-11-30 | 09:00 CLST (Hora Chile, UTC-03:00)
+# Señales — 2026-12-01 | 09:00 CLST (Hora Chile, UTC-03:00)
 
 > 🌎 Hora local Santiago. Resto del mundo: 12:00 UTC. Sesión: Daily Close.
 >
-> 14 acciones · 0 COMPRAR/ACUMULAR · DEFENSIVO — sin entradas claras, efectivo o esperar.
+> 14 acciones · 2 COMPRAR/ACUMULAR · 🏷️ 3 en oferta · SELECTIVO — pocas entradas claras, elegir solo las mejores.
 
 ## 🧭 Resumen del día
 
-**Sin señales de compra hoy** — mejor día para observar y mantener efectivo. No pasar nada también es una decisión.
+**Para comprar:** **BE** (56), **ALAB** (56). La mejor opción del día es **BE** con score 56 y convicción media.
 
-**Para vigilar:** 5 acciones a la espera de su momento (ELMD, POWL, CRDO, MU…).
+**🏷️ Calidad en oferta:** **BE** (T2), **ALAB** (T2), **IONQ** (T1) — empresas buenas castigadas por el precio, para entrar de a poco (ver su ficha).
 
-**Para evitar:** 9 acciones con momento negativo; no tocarlas aunque bajen 'baratas'.
+**Para vigilar:** 7 acciones a la espera de su momento (GEV, ELMD, CRDO, MU…).
 
-**Ánimo general:** defensivo — el mercado no regala nada hoy.
+**Para evitar:** 5 acciones con momento negativo; no tocarlas aunque bajen 'baratas'.
+
+**Ánimo general:** templado — hay señales pero ninguna para apostar fuerte.
 
 
 ---
@@ -21,7 +23,71 @@
 
 Cada acción tiene una nota (score 0-100) y una frase que dice qué hacer. Si quieres el porqué, abre el desplegable.
 
-## ⚪ ELMD $24.71 `-1.0%` — WATCH (52) · convicción baja
+## 🔵 BE $192.42 `+18.0%` — ACCUMULATE (56) · convicción media
+
+*Se está recuperando: momento del segundo tramo.*
+
+🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +138% (a toda máquina) · Margen 14% (sano) · ROE 40% (extraordinario) · P/E 36 (caro) · Deuda 142 (deuda manejable)
+
+**Técnico:** Tendencia: sin dirección clara · RSI 50 (tibio = normal) · Precio +7% sobre su promedio (estirado) · Momentum 3m -10% (frío) · Caída -13% (descuento ideal)
+Comprar entre $179.96 y $192.42 · Si baja de $126.35 arrancar · Meta $302.35 · Premio 2.3 (premio excelente) por cada $1 en riesgo
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable) · ⚠️ Tendencia lateral/indefinida, Bajo SPY por -6% en 3m · 📌 Incremento de 18.03%
+
+</details>
+
+---
+
+## 🔵 ALAB $219.25 `+6.0%` — ACCUMULATE (56, +1) · convicción alta
+
+*Se está recuperando: momento del segundo tramo.*
+
+🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +154% (a toda máquina) · Margen 30% (premium) · ROE 28% (extraordinario) · P/E 30 (razonable) · Deuda 2 (poca deuda)
+
+**Técnico:** Tendencia: sin dirección clara · RSI 51 (tibio = normal) · Precio +4% sobre su promedio (sano) · Momentum 3m -22% (congelado) · Caída -15% (descuento ideal)
+Comprar entre $211.14 y $219.25 · Si baja de $154.91 arrancar · Meta $401.74 · Premio 3.4 (premio excelente) por cada $1 en riesgo
+
+**Noticias 7d:** 🟢 +1.0 (1) — "Las acciones de Ambiq Micro cotizan al alza después de que la compañía informara resultados financieros del cu"
+
+**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Momentum 3m -22% (débil) · 📌 Incremento de 6.0%
+
+</details>
+
+---
+
+## ⚪ GEV $776.26 `+5.6%` — WATCH (54) · convicción media
+
+*Mirar nomás, todavía no comprar.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +27% (a toda máquina) · Margen 24% (sano) · ROE 93% (extraordinario) · P/E 30 (razonable) · Deuda 30 (poca deuda)
+
+**Técnico:** Tendencia: viento en contra · RSI 43 (frío = zona de compra) · Precio -1% bajo su promedio (pequeño descuento) · Momentum 3m -14% (frío) · Caída -16% (muy barato, solo si la empresa es buena)
+Comprar entre $784.47 y $784.02 · Si baja de $620.28 arrancar · Meta $1052.16 · Premio 1.6 (buen premio) por cada $1 en riesgo
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -14% (débil) · 📌 Incremento de 5.57%
+
+</details>
+
+---
+
+## ⚪ ELMD $24.49 `-0.9%` — WATCH (52) · convicción media
 
 *Mirar nomás, todavía no comprar.*
 
@@ -30,38 +96,18 @@ Cada acción tiene una nota (score 0-100) y una frase que dice qué hacer. Si qu
 
 **Fundamentales:** Ventas +11% (crece) · Margen 16% (sano) · ROE 24% (extraordinario) · P/E 40 (caro) · Deuda 0 (poca deuda)
 
-**Técnico:** Tendencia: viento en contra · RSI 33 (frío = zona de compra) · Precio -2% bajo su promedio (pequeño descuento) · Momentum 3m -12% (frío) · Caída -12% (descuento ideal)
-Comprar entre $25.24 y $24.96 · Si baja de $21.42 arrancar · Meta $28.95 · Premio 1.0 (premio justo) por cada $1 en riesgo
+**Técnico:** Tendencia: viento en contra · RSI 33 (frío = zona de compra) · Precio -2% bajo su promedio (pequeño descuento) · Momentum 3m -10% (frío) · Caída -13% (descuento ideal)
+Comprar entre $25.11 y $24.73 · Si baja de $21.45 arrancar · Meta $28.95 · Premio 1.0 (premio justo) por cada $1 en riesgo
 
 **Noticias 7d:** 🟡 +0.0 (1) — "Electromed: 3 conclusiones clave para los inversores a largo plazo"
 
-**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -12% (débil), Pullback ideal 12% desde máx 20d · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Tendencia bajista, Bajo SPY por -6% en 3m · 📌 Decremento de -0.89%
 
 </details>
 
 ---
 
-## ⚪ POWL $158.57 `+2.3%` — WATCH (42) · convicción baja
-
-*Mirar nomás, todavía no comprar.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +33% (a toda máquina) · Margen 18% (sano) · ROE 30% (extraordinario) · P/E 16 (barato) · Deuda 0 (poca deuda)
-
-**Técnico:** Tendencia: sin dirección clara · RSI 66 (caliente = subiendo fuerte) · Precio +7% sobre su promedio (estirado) · Momentum 3m -12% (frío) · Caída -5% (casi en máximos)
-Comprar entre $148.87 y $160.16 · Si baja de $109.84 arrancar · Meta $207.40 · Premio 1.5 (buen premio) por cada $1 en riesgo
-
-**Noticias 7d:** sin noticias frescas
-
-**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable) · ⚠️ Tendencia lateral/indefinida, Momentum 3m -12% (débil), Pullback leve 5% · 📌 Sin cambios
-
-</details>
-
----
-
-## ⚪ CRDO $115.57 `+8.2%` — WATCH (42, +1) · convicción baja
+## ⚪ CRDO $120.43 `+4.2%` — WATCH (42, +1) · convicción alta
 
 *Mirar nomás, todavía no comprar.*
 
@@ -70,18 +116,18 @@ Comprar entre $148.87 y $160.16 · Si baja de $109.84 arrancar · Meta $207.40 �
 
 **Fundamentales:** Ventas +115% (a toda máquina) · Margen 34% (premium) · ROE 31% (extraordinario) · P/E 12 (barato) · Deuda 1 (poca deuda)
 
-**Técnico:** Tendencia: viento en contra · RSI 48 (tibio = normal) · Precio -8% bajo su promedio (castigado) · Momentum 3m -49% (congelado) · Caída -28% (derrumbe = esperar)
-Comprar entre $126.16 y $116.73 · Si baja de $78.41 arrancar · Meta $231.59 · Premio 2.2 (premio excelente) por cada $1 en riesgo
+**Técnico:** Tendencia: viento en contra · RSI 45 (frío = zona de compra) · Precio -3% bajo su promedio (pequeño descuento) · Momentum 3m -42% (congelado) · Caída -21% (derrumbe = esperar)
+Comprar entre $124.63 y $121.63 · Si baja de $78.99 arrancar · Meta $231.59 · Premio 2.3 (premio excelente) por cada $1 en riesgo
 
 **Noticias 7d:** 🟢 +1.0 (1) — "Las acciones de Ambiq Micro cotizan al alza después de que la compañía informara resultados financieros del cu"
 
-**Síntesis IA:** ✅ Revenue growth +115% (excelente), Margen 34% (premium) · ⚠️ Tendencia bajista, Momentum 3m -49% (débil), Caída fuerte 28% — posible cambio de tendencia · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +115% (excelente), Margen 34% (premium) · ⚠️ Tendencia bajista, Momentum 3m -42% (débil) · 📌 Incremento de 4.21%
 
 </details>
 
 ---
 
-## ⚪ MU $646.95 `+7.6%` — WATCH (41) · convicción baja
+## ⚪ MU $690.46 `+6.7%` — WATCH (41) · convicción baja
 
 *Mirar nomás, todavía no comprar.*
 
@@ -90,18 +136,38 @@ Comprar entre $126.16 y $116.73 · Si baja de $78.41 arrancar · Meta $231.59 ·
 
 **Fundamentales:** Ventas +379% (a toda máquina) · Margen 64% (premium) · ROE 88% (extraordinario) · P/E 3 (barato) · Deuda 4 (poca deuda)
 
-**Técnico:** Tendencia: viento en contra · RSI 46 (tibio = normal) · Precio -11% bajo su promedio (castigado) · Momentum 3m -32% (congelado) · Caída -29% (derrumbe = esperar)
-Comprar entre $728.44 y $653.42 · Si baja de $478.23 arrancar · Meta $1108.55 · Premio 1.5 (buen premio) por cada $1 en riesgo
+**Técnico:** Tendencia: viento en contra · RSI 47 (tibio = normal) · Precio -4% bajo su promedio (pequeño descuento) · Momentum 3m -26% (congelado) · Caída -23% (derrumbe = esperar)
+Comprar entre $718.72 y $697.36 · Si baja de $478.13 arrancar · Meta $1108.55 · Premio 1.6 (buen premio) por cada $1 en riesgo
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +379% (excelente), Margen 64% (premium) · ⚠️ Tendencia bajista, Momentum 3m -32% (débil), Caída fuerte 29% — posible cambio de tendencia · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +379% (excelente), Margen 64% (premium) · ⚠️ Tendencia bajista, Momentum 3m -26% (débil) · 📌 Incremento de 6.73%
 
 </details>
 
 ---
 
-## ⚪ NOW $92.80 `+0.7%` — WATCH (40) · convicción baja
+## ⚪ VICR $138.35 `+5.5%` — WATCH (40) · convicción baja
+
+*Mirar nomás, todavía no comprar.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +78% (a toda máquina) · Margen 32% (premium) · ROE 24% (extraordinario) · P/E 23 (razonable) · Deuda 1 (poca deuda)
+
+**Técnico:** Tendencia: viento en contra · RSI 37 (frío = zona de compra) · Precio -7% bajo su promedio (castigado) · Momentum 3m -21% (congelado) · Caída -29% (derrumbe = esperar)
+Comprar entre $148.92 y $139.73 · Si baja de $96.95 arrancar · Meta $331.00 · Premio 3.5 (premio excelente) por cada $1 en riesgo
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Tendencia bajista, Momentum 3m -21% (débil) · 📌 Incremento de 5.47%
+
+</details>
+
+---
+
+## ⚪ NOW $90.68 `-2.3%` — WATCH (40) · convicción baja
 
 *Mirar nomás, todavía no comprar.*
 
@@ -110,183 +176,129 @@ Comprar entre $728.44 y $653.42 · Si baja de $478.23 arrancar · Meta $1108.55 
 
 **Fundamentales:** Ventas +20% (fuerte) · Margen 9% (fino) · ROE 12% (normal) · P/E 19 (barato) · Deuda 64 (deuda manejable)
 
-**Técnico:** Tendencia: viento en contra · RSI 35 (frío = zona de compra) · Precio -6% bajo su promedio (castigado) · Momentum 3m -37% (congelado) · Caída -17% (muy barato, solo si la empresa es buena)
-Comprar entre $98.46 y $93.73 · Si baja de $82.32 arrancar · Meta $159.50 · Premio 3.8 (premio excelente) por cada $1 en riesgo
+**Técnico:** Tendencia: viento en contra · RSI 31 (frío = zona de compra) · Precio -7% bajo su promedio (castigado) · Momentum 3m -36% (congelado) · Caída -19% (muy barato, solo si la empresa es buena)
+Comprar entre $97.74 y $91.59 · Si baja de $82.33 arrancar · Meta $159.50 · Premio 4.0 (premio excelente) por cada $1 en riesgo
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Tendencia bajista, Momentum 3m -37% (débil), Pullback profundo 17% (oportunidad si fundamentals sólidos), RSI 35 (sobrevendido — zona de compra) · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Tendencia bajista, Momentum 3m -36% (débil) · 📌 Decremento de -2.28%
 
 </details>
 
 ---
 
-## 🟡 GEV $735.31 `+2.8%` — WAIT (39) · convicción baja
+## ⚪ POWL $164.56 `+3.8%` — WATCH (40) · convicción baja
+
+*Mirar nomás, todavía no comprar.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +33% (a toda máquina) · Margen 18% (sano) · ROE 30% (extraordinario) · P/E 17 (barato) · Deuda 0 (poca deuda)
+
+**Técnico:** Tendencia: sin dirección clara · RSI 65 (caliente = subiendo fuerte) · Precio +10% sobre su promedio (estirado) · Momentum 3m -4% (plano) · Caída -1% (casi en máximos)
+Comprar entre $149.29 y $166.21 · Si baja de $110.03 arrancar · Meta $207.40 · Premio 1.5 (buen premio) por cada $1 en riesgo
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable) · ⚠️ Tendencia lateral/indefinida · 📌 Incremento de 3.78%
+
+</details>
+
+---
+
+## 🟡 VRT $187.74 `+5.0%` — WAIT (37) · convicción baja
 
 *Esperar, el momento está malo.*
 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +27% (a toda máquina) · Margen 24% (sano) · ROE 93% (extraordinario) · P/E 28 (razonable) · Deuda 30 (poca deuda)
+**Fundamentales:** Ventas +61% (a toda máquina) · Margen 16% (sano) · ROE 47% (extraordinario) · P/E 19 (barato) · Deuda 61 (deuda manejable)
 
-**Técnico:** Tendencia: viento en contra · RSI 45 (frío = zona de compra) · Precio -7% bajo su promedio (castigado) · Momentum 3m -18% (congelado) · Caída -21% (derrumbe = esperar)
+**Técnico:** Tendencia: viento en contra · RSI 45 (frío = zona de compra) · Precio -3% bajo su promedio (pequeño descuento) · Momentum 3m -27% (congelado) · Caída -22% (derrumbe = esperar)
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -18% (débil), Caída fuerte 21% — posible cambio de tendencia · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -27% (débil) · 📌 Incremento de 5.05%
 
 </details>
 
 ---
 
-## 🟡 ALAB $206.84 `+8.7%` — WAIT (39, +1) · convicción baja
+## 🟡 IONQ $26.26 `+5.2%` — WAIT (32) · convicción baja
 
-*Esperar, el momento está malo.*
+*Oportunidad en pánico: empresa buena muy castigada, para entrar de a poco.*
 
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +154% (a toda máquina) · Margen 30% (premium) · ROE 28% (extraordinario) · P/E 29 (razonable) · Deuda 2 (poca deuda)
-
-**Técnico:** Tendencia: viento en contra · RSI 54 (tibio = normal) · Precio -3% bajo su promedio (pequeño descuento) · Momentum 3m -30% (congelado) · Caída -25% (derrumbe = esperar)
-
-**Noticias 7d:** 🟢 +1.0 (1) — "Las acciones de Ambiq Micro cotizan al alza después de que la compañía informara resultados financieros del cu"
-
-**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Tendencia bajista, Momentum 3m -30% (débil), Caída fuerte 25% — posible cambio de tendencia · 📌 Sin cambios
-
-</details>
-
----
-
-## 🟡 IONQ $24.97 `+6.1%` — WAIT (37) · convicción baja
-
-*Esperar, el momento está malo.*
+🏷️ **OFERTA T1 — pánico con calidad (RSI<30, fund élite): primer tramo**
 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
 **Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -18 (barato) · Deuda 3 (poca deuda)
 
-**Técnico:** Tendencia: viento en contra · RSI 34 (frío = zona de compra) · Precio -10% bajo su promedio (castigado) · Momentum 3m -36% (congelado) · Caída -31% (derrumbe = esperar)
+**Técnico:** Tendencia: viento en contra · RSI 29 (muy frío = posible oferta) · Precio -4% bajo su promedio (pequeño descuento) · Momentum 3m -30% (congelado) · Caída -28% (derrumbe = esperar)
 
 **Noticias 7d:** 🟡 +0.0 (1) — "CORRECCIÓN: La oferta de notas sénior convertibles de T1 Energy se informó el 15 de abril"
 
-**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium) · ⚠️ Tendencia bajista, Momentum 3m -36% (débil), Caída fuerte 31% — posible cambio de tendencia · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium) · ⚠️ Tendencia bajista, Momentum 3m -30% (débil) · 📌 Incremento de 5.17%
 
 </details>
 
 ---
 
-## 🟡 VRT $178.71 `+3.1%` — WAIT (36, -1) · convicción baja
-
-*Esperar, el momento está malo.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +61% (a toda máquina) · Margen 16% (sano) · ROE 47% (extraordinario) · P/E 18 (barato) · Deuda 61 (deuda manejable)
-
-**Técnico:** Tendencia: viento en contra · RSI 48 (tibio = normal) · Precio -8% bajo su promedio (castigado) · Momentum 3m -31% (congelado) · Caída -26% (derrumbe = esperar)
-
-**Noticias 7d:** 🔴 -1.0 (1) — "Apple subió de categoría, Qualcomm bajó de categoría: los principales analistas de Wall Street llaman"
-
-**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -31% (débil), Caída fuerte 26% — posible cambio de tendencia · 📌 Sin cambios
-
-</details>
-
----
-
-## 🟡 VICR $131.17 `+4.6%` — WAIT (36) · convicción baja
-
-*Esperar, el momento está malo.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +78% (a toda máquina) · Margen 32% (premium) · ROE 24% (extraordinario) · P/E 22 (razonable) · Deuda 1 (poca deuda)
-
-**Técnico:** Tendencia: viento en contra · RSI 43 (frío = zona de compra) · Precio -13% bajo su promedio (castigado) · Momentum 3m -30% (congelado) · Caída -34% (derrumbe = esperar)
-
-**Noticias 7d:** sin noticias frescas
-
-**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Tendencia bajista, Momentum 3m -30% (débil), Caída fuerte 34% — posible cambio de tendencia · 📌 Sin cambios
-
-</details>
-
----
-
-## 🟡 BE $163.02 `+6.6%` — WAIT (34) · convicción baja
-
-*Esperar, el momento está malo.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +138% (a toda máquina) · Margen 14% (sano) · ROE 40% (extraordinario) · P/E 30 (razonable) · Deuda 142 (deuda manejable)
-
-**Técnico:** Tendencia: viento en contra · RSI 47 (tibio = normal) · Precio -10% bajo su promedio (castigado) · Momentum 3m -21% (congelado) · Caída -26% (derrumbe = esperar)
-
-**Noticias 7d:** sin noticias frescas
-
-**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -21% (débil), Caída fuerte 26% — posible cambio de tendencia · 📌 Sin cambios
-
-</details>
-
----
-
-## 🔴 RKLB $50.88 `+8.2%` — AVOID (11) · convicción baja
+## 🔴 RKLB $54.27 `+6.7%` — AVOID (11) · convicción baja
 
 *Evitar por ahora.*
 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +73% (a toda máquina) · Margen -26% (en rojo) · ROE -6% (débil) · P/E 711 (muy caro) · Deuda 2 (poca deuda)
+**Fundamentales:** Ventas +73% (a toda máquina) · Margen -26% (en rojo) · ROE -6% (débil) · P/E 758 (muy caro) · Deuda 2 (poca deuda)
 
-**Técnico:** Tendencia: viento en contra · RSI 48 (tibio = normal) · Precio -6% bajo su promedio (castigado) · Momentum 3m -20% (congelado) · Caída -26% (derrumbe = esperar)
-
-**Noticias 7d:** 🟡 +0.0 (1) — "SpaceX presenta la enmienda S-1 y divulga el acuerdo de servicio en la nube de junio de 2026 para proporcionar"
-
-**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Tendencia bajista, Momentum 3m -20% (débil) · 📌 Sin cambios
-
-</details>
-
----
-
-## 🔴 USAR $6.70 `+1.7%` — AVOID (5, -1) · convicción baja
-
-*Evitar por ahora.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas s/d · Margen s/d · ROE -5% (débil) · P/E 28 (razonable) · Deuda 14 (poca deuda)
-
-**Técnico:** Tendencia: viento en contra · RSI 37 (frío = zona de compra) · Precio -12% bajo su promedio (castigado) · Momentum 3m -62% (congelado) · Caída -33% (derrumbe = esperar)
-
-**Noticias 7d:** 🔴 -1.0 (1) — "Viamet Reports recibió la designación de medicamento huérfano para VT-1598 para el tratamiento de la coccidioi"
-
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -62% (débil), Caída fuerte 33% — posible cambio de tendencia, RSI 37 (sobrevendido — zona de compra) · 📌 Sin cambios
-
-</details>
-
----
-
-## 🔴 OKLO $20.85 `+7.1%` — AVOID (2) · convicción baja
-
-*Evitar por ahora.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas s/d · Margen s/d · ROE -7% (débil) · P/E -18 (barato) · Deuda 0 (poca deuda)
-
-**Técnico:** Tendencia: viento en contra · RSI 42 (frío = zona de compra) · Precio -8% bajo su promedio (castigado) · Momentum 3m -49% (congelado) · Caída -25% (derrumbe = esperar)
+**Técnico:** Tendencia: sin dirección clara · RSI 45 (frío = zona de compra) · Precio +0% sobre su promedio (sano) · Momentum 3m -13% (frío) · Caída -20% (derrumbe = esperar)
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -49% (débil), Caída fuerte 25% — posible cambio de tendencia, RSI 42 (zona baja) · 📌 Sin cambios
+**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Momentum 3m -13% (débil) · 📌 Incremento de 6.66%
+
+</details>
+
+---
+
+## 🔴 USAR $6.75 `+0.8%` — AVOID (6) · convicción baja
+
+*Evitar por ahora.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas s/d · Margen s/d · ROE -5% (débil) · P/E 29 (razonable) · Deuda 14 (poca deuda)
+
+**Técnico:** Tendencia: viento en contra · RSI 31 (frío = zona de compra) · Precio -10% bajo su promedio (castigado) · Momentum 3m -61% (congelado) · Caída -32% (derrumbe = esperar)
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -61% (débil) · 📌 Incremento de 0.75%
+
+</details>
+
+---
+
+## 🔴 OKLO $21.64 `+3.8%` — AVOID (6) · convicción baja
+
+*Evitar por ahora.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas s/d · Margen s/d · ROE -7% (débil) · P/E -19 (barato) · Deuda 0 (poca deuda)
+
+**Técnico:** Tendencia: viento en contra · RSI 31 (frío = zona de compra) · Precio -3% bajo su promedio (pequeño descuento) · Momentum 3m -44% (congelado) · Caída -22% (derrumbe = esperar)
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -44% (débil) · 📌 Incremento de 3.79%
 
 </details>
 
@@ -296,9 +308,9 @@ Comprar entre $98.46 y $93.73 · Si baja de $82.32 arrancar · Meta $159.50 · P
 
 ## 🎓 Aprende algo hoy
 
-### Riesgo 2%: la regla que te deja seguir vivo
+### ¿Qué es un 'gap' y por qué el stop a veces no salva?
 
-Si arriesgas el 2% de tu capital por operación, una racha de 10 errores seguidos te cuesta ~18% del total: doloroso pero recuperable. Si arriesgas 20% por operación, esa misma racha te borra la cuenta. Ninguna señal, ni de IA ni humana, acierta siempre.
+Si una empresa anuncia pésimas noticias después del cierre, la acción puede abrir mañana directamente -20% bajo tu stop: eso es un gap. El stop te vende al precio que exista, no al que soñaste. Es la razón de no concentrar todo en una sola acción ni en un solo sector.
 
 ---
 
