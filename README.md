@@ -1,4 +1,4 @@
-# Señales — 2026-12-15 | 09:00 CLST (Hora Chile, UTC-03:00)
+# Señales — 2026-12-16 | 09:00 CLST (Hora Chile, UTC-03:00)
 
 > 🌎 Hora local Santiago. Resto del mundo: 12:00 UTC. Sesión: Daily Close.
 >
@@ -6,7 +6,7 @@
 
 ## 🧭 Resumen del día
 
-**Para comprar:** **MU** (56). La mejor opción del día es **MU** con score 56 y convicción media.
+**Para comprar:** **MU** (55). La mejor opción del día es **MU** con score 55 y convicción media.
 
 **🏷️ Calidad en oferta:** **MU** (T2), **CRDO** (T1) — empresas buenas castigadas por el precio, para entrar de a poco (ver su ficha).
 
@@ -23,7 +23,7 @@
 
 Cada acción tiene una nota (score 0-100) y una frase que dice qué hacer. Si quieres el porqué, abre el desplegable.
 
-## 🔵 MU $739.65 `-2.3%` — ACCUMULATE (56, -1) · convicción media
+## 🔵 MU $739.65 `-2.3%` — ACCUMULATE (55, -2) · convicción media
 
 *Se está recuperando: momento del segundo tramo.*
 
@@ -39,7 +39,7 @@ Comprar entre $696.28 y $739.65 · Si baja de $517.42 arrancar · Meta $1089.05 
 
 **Noticias 7d:** 🔴 -0.5 (2) — "Las acciones de Cloudflare cotizan al alza después de que Piper Sandler las subiera de Neutral a Sobreponderad" / "Amcor anuncia la fecha efectiva del 15 de enero para la división inversa de acciones"
 
-**Síntesis IA:** ✅ Revenue growth +379% (excelente), Margen 64% (premium) · ⚠️ Momentum 3m -20% (débil), Pullback ideal 8% desde máx 20d · 📌 Incremento de 4 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +379% (excelente), Margen 64% (premium) · ⚠️ Momentum 3m -20% (débil), Pullback ideal 8% desde máx 20d · 📌 AUMENTO
 
 </details>
 
@@ -52,14 +52,14 @@ Comprar entre $696.28 y $739.65 · Si baja de $517.42 arrancar · Meta $1089.05 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +27% (a toda máquina) · Margen 24% (sano) · ROE 93% (extraordinario) · P/E 26 (razonable) · Deuda 30 (poca deuda)
+**Fundamentales:** Ventas +27% (a toda máquina) · Margen 24% (sano) · ROE 93% (extraordinario) · P/E 27 (razonable) · Deuda 30 (poca deuda)
 
 **Técnico:** Tendencia: viento en contra · RSI 43 (frío = zona de compra) · Precio -6% bajo su promedio (castigado) · Momentum 3m -24% (congelado) · Caída -19% (muy barato, solo si la empresa es buena)
 Comprar entre $750.83 y $710.62 · Si baja de $630.80 arrancar · Meta $1052.16 · Premio 2.5 (premio excelente) por cada $1 en riesgo
 
 **Noticias 7d:** 🟡 +0.0 (2) — "Intel rebajó su calificación, Marvell mejoró: los principales analistas de Wall Street llaman" / "Polar Power recibe una orden de compra inicial para 50 cargadores rápidos móviles EVMC30K para respaldar los s"
 
-**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -24% (débil) · 📌 Incremento de 13 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -24% (débil), Pullback profundo 19% (oportunidad si fundamentals sólidos) · 📌 IGUAL
 
 </details>
 
@@ -79,7 +79,7 @@ Comprar entre $183.94 y $172.29 · Si baja de $147.59 arrancar · Meta $257.96 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -29% (débil) · 📌 Decremento de 4 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -29% (débil), Pullback profundo 20% (oportunidad si fundamentals sólidos) · 📌 IGUAL
 
 </details>
 
@@ -97,15 +97,15 @@ Comprar entre $183.94 y $172.29 · Si baja de $147.59 arrancar · Meta $257.96 �
 **Técnico:** Tendencia: viento en contra · RSI 48 (tibio = normal) · Precio -3% bajo su promedio (pequeño descuento) · Momentum 3m -12% (frío) · Caída -9% (descuento ideal)
 Comprar entre $23.80 y $23.32 · Si baja de $20.14 arrancar · Meta $28.48 · Premio 1.3 (premio justo) por cada $1 en riesgo
 
-**Noticias 7d:** sin noticias frescas
+**Noticias 7d:** 🟡 +0.0 (1) — "Electromed: el caso para llamarlo compuesto para el cuidado de la salud"
 
-**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -12% (débil) · 📌 Incremento de 8 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -12% (débil), Pullback ideal 9% desde máx 20d · 📌 IGUAL
 
 </details>
 
 ---
 
-## ⚪ ALAB $184.34 `-1.5%` — WATCH (41, -2) · convicción baja
+## ⚪ ALAB $184.34 `-1.5%` — WATCH (40, -3) · convicción baja
 
 *Mirar nomás, todavía no comprar.*
 
@@ -119,7 +119,7 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 **Noticias 7d:** 🔴 -1.0 (1) — "La iniciación de SpaceX y la rebaja de Apple entre las principales llamadas de hoy en Wall Street"
 
-**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Tendencia bajista, Momentum 3m -32% (débil) · 📌 Decremento de 12 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Tendencia bajista, Momentum 3m -32% (débil), Caída fuerte 23% — posible cambio de tendencia · 📌 DISMINUYÓ
 
 </details>
 
@@ -140,7 +140,7 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +102% (excelente), Margen 33% (premium) · ⚠️ Tendencia bajista, Momentum 3m -48% (débil) · 📌 Incremento de 1 punto en el score
+**Síntesis IA:** ✅ Revenue growth +102% (excelente), Margen 33% (premium) · ⚠️ Tendencia bajista, Momentum 3m -48% (débil), Caída fuerte 36% — posible cambio de tendencia · 📌 IGUAL
 
 </details>
 
@@ -153,13 +153,13 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +78% (a toda máquina) · Margen 32% (premium) · ROE 24% (extraordinario) · P/E 20 (razonable) · Deuda 1 (poca deuda)
+**Fundamentales:** Ventas +78% (a toda máquina) · Margen 32% (premium) · ROE 24% (extraordinario) · P/E 21 (razonable) · Deuda 1 (poca deuda)
 
 **Técnico:** Tendencia: viento en contra · RSI 40 (frío = zona de compra) · Precio -9% bajo su promedio (castigado) · Momentum 3m -32% (congelado) · Caída -24% (derrumbe = esperar)
 
 **Noticias 7d:** 🟡 +0.0 (1) — "Aceleración que indica $ 18 por acción, oferta pública inicial con un precio de $ 18 por acción en 30 millones"
 
-**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Tendencia bajista, Momentum 3m -32% (débil) · 📌 Decremento de 19 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Tendencia bajista, Momentum 3m -32% (débil), Caída fuerte 24% — posible cambio de tendencia · 📌 IGUAL
 
 </details>
 
@@ -178,7 +178,7 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 **Noticias 7d:** 🟡 +0.0 (1) — "Aceleración que indica $ 18 por acción, oferta pública inicial con un precio de $ 18 por acción en 30 millones"
 
-**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -16% (débil) · 📌 Decremento de 1 punto en el score
+**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -16% (débil), Caída fuerte 21% — posible cambio de tendencia · 📌 IGUAL
 
 </details>
 
@@ -197,26 +197,26 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -35% (débil) · 📌 Decremento de 1 punto en el score
+**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -35% (débil), Caída fuerte 25% — posible cambio de tendencia · 📌 IGUAL
 
 </details>
 
 ---
 
-## 🟡 IONQ $28.40 `-2.1%` — WAIT (31, -1) · convicción baja
+## 🟡 IONQ $28.40 `-2.1%` — WAIT (30, -2) · convicción baja
 
 *Esperar, el momento está malo.*
 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -20 (barato) · Deuda 3 (poca deuda)
+**Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -21 (barato) · Deuda 3 (poca deuda)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 61 (caliente = subiendo fuerte) · Precio +5% sobre su promedio (sano) · Momentum 3m -23% (congelado) · Caída -22% (derrumbe = esperar)
 
 **Noticias 7d:** 🔴 -0.5 (2) — "Reuters informó que Samsung Electronics dijo que no está revisando la posibilidad de emitir recibos de depósit" / "La iniciación de SpaceX y la rebaja de Apple entre las principales llamadas de hoy en Wall Street"
 
-**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium) · ⚠️ Tendencia lateral/indefinida, Momentum 3m -23% (débil) · 📌 Decremento de 10 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium) · ⚠️ Tendencia lateral/indefinida, Momentum 3m -23% (débil), Caída fuerte 22% — posible cambio de tendencia · 📌 DISMINUYÓ
 
 </details>
 
@@ -229,13 +229,13 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +73% (a toda máquina) · Margen -26% (en rojo) · ROE -6% (débil) · P/E 795 (muy caro) · Deuda 2 (poca deuda)
+**Fundamentales:** Ventas +73% (a toda máquina) · Margen -26% (en rojo) · ROE -6% (débil) · P/E 797 (muy caro) · Deuda 2 (poca deuda)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 62 (caliente = subiendo fuerte) · Precio +5% sobre su promedio (estirado) · Momentum 3m -11% (frío) · Caída -8% (descuento ideal)
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Momentum 3m -11% (débil) · 📌 Decremento de 4 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Tendencia lateral/indefinida, Momentum 3m -11% (débil) · 📌 IGUAL
 
 </details>
 
@@ -252,9 +252,9 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 **Técnico:** Tendencia: viento en contra · RSI 24 (muy frío = posible oferta) · Precio -11% bajo su promedio (castigado) · Momentum 3m -44% (congelado) · Caída -24% (derrumbe = esperar)
 
-**Noticias 7d:** 🔴 -0.5 (2) — "Veea anuncia el lanzamiento de código abierto de Lobster Trap; " / "Las acciones de BeLive reanudan su negociación"
+**Noticias 7d:** 🔴 -0.3 (3) — "Operaciones finales del informe de medio tiempo de CNBC: Freeport-McMoRan, Cheniere Energy, FTAI Aviation, Box" / "Veea anuncia el lanzamiento de código abierto de Lobster Trap; " / "Las acciones de BeLive reanudan su negociación"
 
-**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Tendencia bajista, Momentum 3m -44% (débil) · 📌 Incremento de 18 puntos en el score
+**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Tendencia bajista, Momentum 3m -44% (débil), Caída fuerte 24% — posible cambio de tendencia, RSI 24 (muy sobrevendido — cautela) · 📌 DISMINUYÓ
 
 </details>
 
@@ -267,13 +267,13 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas s/d · Margen s/d · ROE -5% (débil) · P/E -9 (barato) · Deuda 14 (poca deuda)
+**Fundamentales:** Ventas s/d · Margen s/d · ROE -5% (débil) · P/E -8 (barato) · Deuda 14 (poca deuda)
 
 **Técnico:** Tendencia: viento en contra · RSI 37 (frío = zona de compra) · Precio -21% bajo su promedio (castigado) · Momentum 3m -64% (congelado) · Caída -36% (derrumbe = esperar)
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -64% (débil) · 📌 Decremento de 30 puntos en el score
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -64% (débil), Caída fuerte 36% — posible cambio de tendencia, RSI 37 (sobrevendido — zona de compra) · 📌 IGUAL
 
 </details>
 
@@ -292,7 +292,7 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -48% (débil) · 📌 Incremento de 1 punto en el score
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -48% (débil), Caída fuerte 24% — posible cambio de tendencia, RSI 41 (zona baja) · 📌 IGUAL
 
 </details>
 
@@ -302,9 +302,9 @@ Comprar entre $200.81 y $186.18 · Si baja de $147.32 arrancar · Meta $401.74 �
 
 ## 🎓 Aprende algo hoy
 
-### Convicción: no todas las señales nacen iguales
+### Riesgo 2%: la regla que te deja seguir vivo
 
-Una señal de convicción ALTA tiene fundamentales, tendencia, momento y noticias apuntando al mismo lado. Una de BAJA tiene señales cruzadas (ej: empresa buenísima pero precio desplomándose). Con baja convicción, o esperas, o compras solo la mitad de lo pensado.
+Si arriesgas el 2% de tu capital por operación, una racha de 10 errores seguidos te cuesta ~18% del total: doloroso pero recuperable. Si arriesgas 20% por operación, esa misma racha te borra la cuenta. Ninguna señal, ni de IA ni humana, acierta siempre.
 
 ---
 
