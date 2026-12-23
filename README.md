@@ -1,4 +1,4 @@
-# Señales — 2026-12-22 | 09:00 CLST (Hora Chile, UTC-03:00)
+# Señales — 2026-12-23 | 09:00 CLST (Hora Chile, UTC-03:00)
 
 > 🌎 Hora local Santiago. Resto del mundo: 12:00 UTC. Sesión: Daily Close.
 >
@@ -6,9 +6,9 @@
 
 ## 🧭 Resumen del día
 
-**Para comprar:** **POWL** (58), **VRT** (57), **ALAB** (56). La mejor opción del día es **POWL** con score 58 y convicción media.
+**Para comprar:** **POWL** (61), **ALAB** (58), **VRT** (57). La mejor opción del día es **POWL** con score 61 y convicción alta.
 
-**🏷️ Calidad en oferta:** **VRT** (T2), **ALAB** (T2), **VICR** (T2), **GEV** (T2), **MU** (T2), **BE** (T2) — empresas buenas castigadas por el precio, para entrar de a poco (ver su ficha).
+**🏷️ Calidad en oferta:** **ALAB** (T2), **VRT** (T2), **MU** (T2), **VICR** (T2), **GEV** (T2), **BE** (T2) — empresas buenas castigadas por el precio, para entrar de a poco (ver su ficha).
 
 **Para vigilar:** 4 acciones a la espera de su momento (BE, ELMD, IONQ, CRDO…).
 
@@ -23,7 +23,7 @@
 
 Cada acción tiene una nota (score 0-100) y una frase que dice qué hacer. Si quieres el porqué, abre el desplegable.
 
-## 🔵 POWL $168.35 `+0.9%` — ACCUMULATE (58) · convicción media
+## 🔵 POWL $168.35 `+0.9%` — ACCUMULATE (61) · convicción alta
 
 *Para comprar de a poco en la zona indicada.*
 
@@ -37,7 +37,29 @@ Comprar entre $162.52 y $168.35 · Si baja de $138.08 arrancar · Meta $192.45 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -12% (débil) · 📌 score +4
+**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -12% (débil) · 📌 +3
+
+</details>
+
+---
+
+## 🔵 ALAB $224.49 `-6.7%` — ACCUMULATE (58, -1) · convicción media
+
+*Se está recuperando: momento del segundo tramo.*
+
+🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +154% (a toda máquina) · Margen 30% (premium) · ROE 28% (extraordinario) · P/E 29 (razonable) · Deuda 2 (poca deuda)
+
+**Técnico:** Tendencia: sin dirección clara · RSI 50 (tibio = normal) · Precio +10% sobre su promedio (estirado) · Momentum 3m -38% (congelado) · Caída -8% (descuento ideal)
+Comprar entre $204.58 y $224.49 · Si baja de $157.38 arrancar · Meta $335.97 · Premio 2.8 (premio excelente) por cada $1 en riesgo
+
+**Noticias 7d:** 🔴 -1.0 (1) — "Microchip Technology establece una colaboración estratégica con el proveedor de módulos de cámara para automóv"
+
+**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Momentum 3m -38% (débil) · 📌 +3
 
 </details>
 
@@ -52,86 +74,20 @@ Comprar entre $162.52 y $168.35 · Si baja de $138.08 arrancar · Meta $192.45 �
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +61% (a toda máquina) · Margen 16% (sano) · ROE 47% (extraordinario) · P/E 20 (barato) · Deuda 61 (deuda manejable)
+**Fundamentales:** Ventas +61% (a toda máquina) · Margen 16% (sano) · ROE 47% (extraordinario) · P/E 18 (barato) · Deuda 61 (deuda manejable)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 46 (tibio = normal) · Precio +6% sobre su promedio (estirado) · Momentum 3m -22% (congelado) · Caída -8% (descuento ideal)
 Comprar entre $184.06 y $195.08 · Si baja de $154.59 arrancar · Meta $254.59 · Premio 2.4 (premio excelente) por cada $1 en riesgo
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Momentum 3m -22% (débil) · 📌 score +4
+**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Momentum 3m -22% (débil) · 📌 0
 
 </details>
 
 ---
 
-## 🔵 ALAB $224.49 `-6.7%` — ACCUMULATE (56, -3) · convicción media
-
-*Se está recuperando: momento del segundo tramo.*
-
-🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +154% (a toda máquina) · Margen 30% (premium) · ROE 28% (extraordinario) · P/E 31 (razonable) · Deuda 2 (poca deuda)
-
-**Técnico:** Tendencia: sin dirección clara · RSI 50 (tibio = normal) · Precio +10% sobre su promedio (estirado) · Momentum 3m -38% (congelado) · Caída -8% (descuento ideal)
-Comprar entre $204.58 y $224.49 · Si baja de $157.38 arrancar · Meta $335.97 · Premio 2.8 (premio excelente) por cada $1 en riesgo
-
-**Noticias 7d:** 🔴 -1.0 (1) — "Microchip Technology establece una colaboración estratégica con el proveedor de módulos de cámara para automóv"
-
-**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Momentum 3m -38% (débil) · 📌 score +22
-
-</details>
-
----
-
-## 🔵 VICR $140.42 `-3.2%` — ACCUMULATE (56) · convicción media
-
-*Se está recuperando: momento del segundo tramo.*
-
-🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +78% (a toda máquina) · Margen 32% (premium) · ROE 24% (extraordinario) · P/E 23 (razonable) · Deuda 1 (poca deuda)
-
-**Técnico:** Tendencia: sin dirección clara · RSI 46 (tibio = normal) · Precio +3% sobre su promedio (sano) · Momentum 3m -50% (congelado) · Caída -14% (descuento ideal)
-Comprar entre $136.38 y $140.42 · Si baja de $107.08 arrancar · Meta $275.96 · Premio 4.8 (premio excelente) por cada $1 en riesgo
-
-**Noticias 7d:** sin noticias frescas
-
-**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Momentum 3m -50% (débil) · 📌 score +1
-
-</details>
-
----
-
-## 🔵 GEV $822.17 `+0.6%` — ACCUMULATE (55) · convicción media
-
-*Se está recuperando: momento del segundo tramo.*
-
-🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +27% (a toda máquina) · Margen 24% (sano) · ROE 93% (extraordinario) · P/E 31 (razonable) · Deuda 30 (poca deuda)
-
-**Técnico:** Tendencia: sin dirección clara · RSI 53 (tibio = normal) · Precio +8% sobre su promedio (estirado) · Momentum 3m -14% (frío) · Caída -6% (descuento ideal)
-Comprar entre $758.17 y $822.17 · Si baja de $651.82 arrancar · Meta $1005.41 · Premio 2.3 (premio excelente) por cada $1 en riesgo
-
-**Noticias 7d:** sin noticias frescas
-
-**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Momentum 3m -14% (débil) · 📌 score +4
-
-</details>
-
----
-
-## 🔵 MU $800.00 `-0.8%` — ACCUMULATE (54, -3) · convicción media
+## 🔵 MU $800.00 `-0.8%` — ACCUMULATE (56, -1) · convicción media
 
 *Se está recuperando: momento del segundo tramo.*
 
@@ -147,13 +103,13 @@ Comprar entre $725.76 y $800.00 · Si baja de $518.39 arrancar · Meta $1002.51 
 
 **Noticias 7d:** 🔴 -1.0 (1) — "AMD y Under Armour rebajados: llamadas de los principales analistas de Wall Street"
 
-**Síntesis IA:** ✅ Revenue growth +366% (excelente), Margen 69% (premium) · ⚠️ Momentum 3m -25% (débil) · 📌 score +6
+**Síntesis IA:** ✅ Revenue growth +366% (excelente), Margen 69% (premium) · ⚠️ Momentum 3m -25% (débil) · 📌 +3
 
 </details>
 
 ---
 
-## ⚪ BE $210.72 `-1.0%` — WATCH (54) · convicción media
+## 🔵 VICR $140.42 `-3.2%` — ACCUMULATE (56) · convicción media
 
 *Se está recuperando: momento del segundo tramo.*
 
@@ -162,14 +118,58 @@ Comprar entre $725.76 y $800.00 · Si baja de $518.39 arrancar · Meta $1002.51 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +138% (a toda máquina) · Margen 14% (sano) · ROE 40% (extraordinario) · P/E 39 (caro) · Deuda 142 (deuda manejable)
+**Fundamentales:** Ventas +78% (a toda máquina) · Margen 32% (premium) · ROE 24% (extraordinario) · P/E 22 (razonable) · Deuda 1 (poca deuda)
+
+**Técnico:** Tendencia: sin dirección clara · RSI 46 (tibio = normal) · Precio +3% sobre su promedio (sano) · Momentum 3m -50% (congelado) · Caída -14% (descuento ideal)
+Comprar entre $136.38 y $140.42 · Si baja de $107.08 arrancar · Meta $275.96 · Premio 4.8 (premio excelente) por cada $1 en riesgo
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Momentum 3m -50% (débil) · 📌 0
+
+</details>
+
+---
+
+## 🔵 GEV $822.17 `+0.6%` — ACCUMULATE (55) · convicción media
+
+*Se está recuperando: momento del segundo tramo.*
+
+🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +27% (a toda máquina) · Margen 24% (sano) · ROE 93% (extraordinario) · P/E 30 (razonable) · Deuda 30 (poca deuda)
+
+**Técnico:** Tendencia: sin dirección clara · RSI 53 (tibio = normal) · Precio +8% sobre su promedio (estirado) · Momentum 3m -14% (frío) · Caída -6% (descuento ideal)
+Comprar entre $758.17 y $822.17 · Si baja de $651.82 arrancar · Meta $1005.41 · Premio 2.3 (premio excelente) por cada $1 en riesgo
+
+**Noticias 7d:** sin noticias frescas
+
+**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Momentum 3m -14% (débil) · 📌 0
+
+</details>
+
+---
+
+## ⚪ BE $210.72 `-1.0%` — WATCH (54) · convicción baja
+
+*Se está recuperando: momento del segundo tramo.*
+
+🏷️ **OFERTA T2 — recuperó SMA20, tendencia reparándose: segundo tramo**
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +138% (a toda máquina) · Margen 14% (sano) · ROE 40% (extraordinario) · P/E 38 (caro) · Deuda 142 (deuda manejable)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 42 (frío = zona de compra) · Precio +10% sobre su promedio (estirado) · Momentum 3m -23% (congelado) · Caída -10% (descuento ideal)
 Comprar entre $192.25 y $212.83 · Si baja de $122.63 arrancar · Meta $275.99 · Premio 1.2 (premio justo) por cada $1 en riesgo
 
 **Noticias 7d:** 🟡 +0.0 (1) — "EPAM Systems amplía su colaboración con Oracle para ayudar a las empresas de todos los sectores a integrar la "
 
-**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable) · ⚠️ Momentum 3m -23% (débil) · 📌 score +1
+**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable) · ⚠️ Momentum 3m -23% (débil) · 📌 -1
 
 </details>
 
@@ -189,7 +189,7 @@ Comprar entre $23.76 y $23.18 · Si baja de $20.17 arrancar · Meta $28.34 · Pr
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -17% (débil) · 📌 score +5
+**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Tendencia bajista, Momentum 3m -17% (débil) · 📌 0
 
 </details>
 
@@ -202,34 +202,34 @@ Comprar entre $23.76 y $23.18 · Si baja de $20.17 arrancar · Meta $28.34 · Pr
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -25 (barato) · Deuda 3 (poca deuda)
+**Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -23 (barato) · Deuda 3 (poca deuda)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 67 (caliente = subiendo fuerte) · Precio +23% sobre su promedio (estirado) · Momentum 3m -15% (frío) · Caída -5% (descuento ideal)
 Comprar entre $29.52 y $36.59 · Si baja de $17.11 arrancar · Meta $38.81 · Premio 0.7 (premio flojo) por cada $1 en riesgo
 
 **Noticias 7d:** 🟡 +0.0 (1) — "Trio-Tech International anuncia el precio de una oferta directa registrada de 10 millones de dólares por 1.052"
 
-**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium) · ⚠️ Momentum 3m -15% (débil) · 📌 score -2
+**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium) · ⚠️ Momentum 3m -15% (débil) · 📌 0
 
 </details>
 
 ---
 
-## ⚪ CRDO $100.83 `-1.5%` — WATCH (41, -2) · convicción baja
+## ⚪ CRDO $100.83 `-1.5%` — WATCH (42, -1) · convicción baja
 
 *Mirar nomás, todavía no comprar.*
 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +102% (a toda máquina) · Margen 33% (premium) · ROE 29% (extraordinario) · P/E 10 (barato) · Deuda 1 (poca deuda)
+**Fundamentales:** Ventas +102% (a toda máquina) · Margen 33% (premium) · ROE 29% (extraordinario) · P/E 9 (barato) · Deuda 1 (poca deuda)
 
 **Técnico:** Tendencia: viento en contra · RSI 39 (frío = zona de compra) · Precio -1% bajo su promedio (pequeño descuento) · Momentum 3m -48% (congelado) · Caída -21% (derrumbe = esperar)
 Comprar entre $102.19 y $101.84 · Si baja de $74.91 arrancar · Meta $212.46 · Premio 4.0 (premio excelente) por cada $1 en riesgo
 
 **Noticias 7d:** 🔴 -0.5 (2) — "El FMI recorta el pronóstico de crecimiento global citando el retroceso del Brexit" / "Microchip Technology establece una colaboración estratégica con el proveedor de módulos de cámara para automóv"
 
-**Síntesis IA:** ✅ Revenue growth +102% (excelente), Margen 33% (premium) · ⚠️ Tendencia bajista, Momentum 3m -48% (débil) · 📌 score +1
+**Síntesis IA:** ✅ Revenue growth +102% (excelente), Margen 33% (premium) · ⚠️ Tendencia bajista, Momentum 3m -48% (débil), Caída fuerte 21% — posible cambio de tendencia · 📌 -2
 
 </details>
 
@@ -248,7 +248,7 @@ Comprar entre $102.19 y $101.84 · Si baja de $74.91 arrancar · Meta $212.46 ·
 
 **Noticias 7d:** 🟢 +0.5 (2) — "Actualización del mercado a media tarde: Hooker Furniture cae tras resultados pesimistas; " / "Las principales acciones del S&P 500 de los analistas para comprar ahora"
 
-**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Tendencia bajista, Momentum 3m -44% (débil) · 📌 score +12
+**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Tendencia bajista, Momentum 3m -44% (débil), Pullback profundo 17% (oportunidad si fundamentals sólidos), RSI 30 (muy sobrevendido — cautela) · 📌 -1
 
 </details>
 
@@ -261,32 +261,32 @@ Comprar entre $102.19 y $101.84 · Si baja de $74.91 arrancar · Meta $212.46 ·
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas +73% (a toda máquina) · Margen -26% (en rojo) · ROE -6% (débil) · P/E 854 (muy caro) · Deuda 2 (poca deuda)
+**Fundamentales:** Ventas +73% (a toda máquina) · Margen -26% (en rojo) · ROE -6% (débil) · P/E 786 (muy caro) · Deuda 2 (poca deuda)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 56 (tibio = normal) · Precio +10% sobre su promedio (estirado) · Momentum 3m -13% (frío) · Caída -6% (descuento ideal)
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Momentum 3m -13% (débil) · 📌 score +2
+**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Tendencia lateral/indefinida, Momentum 3m -13% (débil) · 📌 +1
 
 </details>
 
 ---
 
-## 🔴 OKLO $21.88 `-0.1%` — AVOID (22) · convicción baja
+## 🔴 OKLO $21.88 `-0.1%` — AVOID (21, -1) · convicción baja
 
 *Evitar por ahora.*
 
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas s/d · Margen s/d · ROE -7% (débil) · P/E -19 (barato) · Deuda 0 (poca deuda)
+**Fundamentales:** Ventas s/d · Margen s/d · ROE -7% (débil) · P/E -18 (barato) · Deuda 0 (poca deuda)
 
 **Técnico:** Tendencia: sin dirección clara · RSI 45 (frío = zona de compra) · Precio +9% sobre su promedio (estirado) · Momentum 3m -44% (congelado) · Caída -10% (descuento ideal)
 
-**Noticias 7d:** 🟡 +0.0 (1) — "Goldman rebajó su calificación y Block subió: los principales analistas de Wall Street llaman"
+**Noticias 7d:** 🔴 -1.0 (1) — "Fusion Fuel Green anuncia posibles ingresos por regalías vinculados a la realeza neta de retorno de la fundici"
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Momentum 3m -44% (débil) · 📌 score +2
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia lateral/indefinida, Momentum 3m -44% (débil), Pullback ideal 10% desde máx 20d, RSI 45 (zona baja) · 📌 0
 
 </details>
 
@@ -299,13 +299,13 @@ Comprar entre $102.19 y $101.84 · Si baja de $74.91 arrancar · Meta $212.46 ·
 <details>
 <summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
 
-**Fundamentales:** Ventas s/d · Margen s/d · ROE -5% (débil) · P/E -8 (barato) · Deuda 14 (poca deuda)
+**Fundamentales:** Ventas s/d · Margen s/d · ROE -5% (débil) · P/E -9 (barato) · Deuda 14 (poca deuda)
 
 **Técnico:** Tendencia: viento en contra · RSI 34 (frío = zona de compra) · Precio -18% bajo su promedio (castigado) · Momentum 3m -67% (congelado) · Caída -38% (derrumbe = esperar)
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -67% (débil) · 📌 score +3
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Tendencia bajista, Momentum 3m -67% (débil), Caída fuerte 38% — posible cambio de tendencia, RSI 34 (sobrevendido — zona de compra) · 📌 +5
 
 </details>
 
@@ -315,9 +315,9 @@ Comprar entre $102.19 y $101.84 · Si baja de $74.91 arrancar · Meta $212.46 ·
 
 ## 🎓 Aprende algo hoy
 
-### ¿Por qué las noticias pueden mover mi señal?
+### Convicción: no todas las señales nacen iguales
 
-Una empresa puede tener números perfectos y caer 15% porque un analista la degradó o salió una demanda. Las noticias son el termómetro del ánimo colectivo: por eso el sistema las lee cada hora y las pesa 20% en la señal final, dando más importancia a las de hoy que a las de hace una semana.
+Una señal de convicción ALTA tiene fundamentales, tendencia, momento y noticias apuntando al mismo lado. Una de BAJA tiene señales cruzadas (ej: empresa buenísima pero precio desplomándose). Con baja convicción, o esperas, o compras solo la mitad de lo pensado.
 
 ---
 
