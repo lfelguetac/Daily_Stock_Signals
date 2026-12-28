@@ -1,4 +1,4 @@
-# Señales — 2026-12-25 | 09:00 CLST (Hora Chile, UTC-03:00)
+# Señales — 2026-12-28 | 09:00 CLST (Hora Chile, UTC-03:00)
 
 > 🌎 Hora local Santiago. Resto del mundo: 12:00 UTC. Sesión: Daily Close.
 >
@@ -6,11 +6,11 @@
 
 ## 🧭 Resumen del día
 
-**Para comprar:** **POWL** (58), **MU** (57), **BE** (56). La mejor opción del día es **POWL** con score 58 y convicción media.
+**Para comprar:** **BE** (58), **POWL** (58), **MU** (57). La mejor opción del día es **BE** con score 58 y convicción media.
 
 **🏷️ Calidad en oferta:** **MU** (T2), **VRT** (T2), **GEV** (T2), **ALAB** (T2) — empresas buenas castigadas por el precio, para entrar de a poco (ver su ficha).
 
-**Para vigilar:** 3 acciones a la espera de su momento (IONQ, ALAB, CRDO…).
+**Para vigilar:** 3 acciones a la espera de su momento (ALAB, IONQ, CRDO…).
 
 **Para evitar:** 6 acciones con momento negativo; no tocarlas aunque bajen 'baratas'.
 
@@ -22,6 +22,26 @@
 ## 🎯 Fichas por ticker (ordenadas por score)
 
 Cada acción tiene una nota (score 0-100) y una frase que dice qué hacer. Si quieres el porqué, abre el desplegable.
+
+## 🔵 BE $212.42 `-2.3%` — ACCUMULATE (58, -3) · convicción media
+
+*Para comprar de a poco en la zona indicada.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +138% (a toda máquina) · Margen 14% (sano) · ROE 40% (extraordinario) · P/E 39 (caro) · Deuda 142 (deuda manejable)
+
+**Técnico:** Tendencia: viento a favor · RSI 49 (tibio = normal) · Precio +6% sobre su promedio (estirado) · Momentum 3m -19% (congelado) · Caída -9% (descuento ideal)
+Comprar entre $200.23 y $212.42 · Si baja de $146.14 arrancar · Meta $241.37 · Premio 0.8 (premio flojo) por cada $1 en riesgo
+
+**Noticias 7d:** 🔴 -1.0 (1) — "Las acciones de energía solar cotizan a la baja en medio de una posible simpatía con First Solar después de qu"
+
+**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -19% (débil) · 📌 -5
+
+</details>
+
+---
 
 ## 🔵 POWL $166.42 `-1.6%` — ACCUMULATE (58) · convicción media
 
@@ -37,7 +57,7 @@ Comprar entre $164.04 y $166.42 · Si baja de $138.79 arrancar · Meta $188.73 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -11% (débil) · 📌 score +0
+**Síntesis IA:** ✅ Revenue growth +33% (excelente), Margen 18% (saludable), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -11% (débil) · 📌 0
 
 </details>
 
@@ -59,33 +79,13 @@ Comprar entre $744.08 y $760.19 · Si baja de $579.47 arrancar · Meta $990.00 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +366% (excelente), Margen 69% (premium) · ⚠️ Momentum 3m -28% (débil) · 📌 score -2
+**Síntesis IA:** ✅ Revenue growth +366% (excelente), Margen 69% (premium) · ⚠️ Momentum 3m -28% (débil) · 📌 -1
 
 </details>
 
 ---
 
-## 🔵 BE $212.42 `-2.3%` — ACCUMULATE (56, -5) · convicción media
-
-*Para comprar de a poco en la zona indicada.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +138% (a toda máquina) · Margen 14% (sano) · ROE 40% (extraordinario) · P/E 39 (caro) · Deuda 142 (deuda manejable)
-
-**Técnico:** Tendencia: viento a favor · RSI 49 (tibio = normal) · Precio +6% sobre su promedio (estirado) · Momentum 3m -19% (congelado) · Caída -9% (descuento ideal)
-Comprar entre $200.23 y $212.42 · Si baja de $146.14 arrancar · Meta $241.37 · Premio 0.8 (premio flojo) por cada $1 en riesgo
-
-**Noticias 7d:** 🔴 -1.0 (1) — "Las acciones de energía solar cotizan a la baja en medio de una posible simpatía con First Solar después de qu"
-
-**Síntesis IA:** ✅ Revenue growth +138% (excelente), Margen 14% (saludable), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -19% (débil) · 📌 score +9
-
-</details>
-
----
-
-## 🔵 VRT $185.55 `-0.8%` — ACCUMULATE (52, -5) · convicción media
+## 🔵 VRT $185.55 `-0.8%` — ACCUMULATE (54, -3) · convicción media
 
 *Se está recuperando: momento del segundo tramo.*
 
@@ -101,33 +101,13 @@ Comprar entre $185.10 y $185.55 · Si baja de $161.12 arrancar · Meta $254.59 �
 
 **Noticias 7d:** 🔴 -1.0 (1) — "Las acciones de energía solar cotizan a la baja en medio de una posible simpatía con First Solar después de qu"
 
-**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Momentum 3m -24% (débil) · 📌 score +2
+**Síntesis IA:** ✅ Revenue growth +61% (excelente), Margen 16% (saludable) · ⚠️ Momentum 3m -24% (débil) · 📌 -5
 
 </details>
 
 ---
 
-## ⚪ IONQ $31.02 `-0.6%` — WATCH (51, +5) · convicción baja
-
-*Mirar nomás, todavía no comprar.*
-
-<details>
-<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
-
-**Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -22 (barato) · Deuda 3 (poca deuda)
-
-**Técnico:** Tendencia: viento a favor · RSI 50 (tibio = normal) · Precio +1% sobre su promedio (sano) · Momentum 3m -30% (congelado) · Caída -19% (muy barato, solo si la empresa es buena)
-Comprar entre $30.80 y $31.33 · Si baja de $21.51 arrancar · Meta $38.19 · Premio 0.8 (premio flojo) por cada $1 en riesgo
-
-**Noticias 7d:** 🟢 +1.0 (1) — "Suspensión comercial: estado de suspensión actualizado a las 8:55:00 a. m. ET: reanudación de la cotización: n"
-
-**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -30% (débil) · 📌 score -5
-
-</details>
-
----
-
-## 🔵 GEV $813.74 `-0.1%` — ACCUMULATE (50, -5) · convicción media
+## 🔵 GEV $813.74 `-0.1%` — ACCUMULATE (52, -3) · convicción media
 
 *Se está recuperando: momento del segundo tramo.*
 
@@ -143,7 +123,7 @@ Comprar entre $769.94 y $813.74 · Si baja de $664.86 arrancar · Meta $950.44 �
 
 **Noticias 7d:** 🔴 -1.0 (1) — "Las acciones de energía solar cotizan a la baja en medio de una posible simpatía con First Solar después de qu"
 
-**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Momentum 3m -14% (débil) · 📌 score -2
+**Síntesis IA:** ✅ Revenue growth +27% (excelente), Margen 24% (saludable) · ⚠️ Momentum 3m -14% (débil) · 📌 -5
 
 </details>
 
@@ -165,7 +145,27 @@ Comprar entre $205.76 y $209.12 · Si baja de $157.10 arrancar · Meta $302.84 �
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Momentum 3m -41% (débil) · 📌 score -8
+**Síntesis IA:** ✅ Revenue growth +154% (excelente), Margen 30% (premium) · ⚠️ Momentum 3m -41% (débil) · 📌 0
+
+</details>
+
+---
+
+## ⚪ IONQ $31.02 `-0.6%` — WATCH (49, +3) · convicción baja
+
+*Mirar nomás, todavía no comprar.*
+
+<details>
+<summary>Fundamentales · Técnico · Noticias · Síntesis</summary>
+
+**Fundamentales:** Ventas +336% (a toda máquina) · Margen 67% (premium) · ROE 7% (normal) · P/E -22 (barato) · Deuda 3 (poca deuda)
+
+**Técnico:** Tendencia: viento a favor · RSI 50 (tibio = normal) · Precio +1% sobre su promedio (sano) · Momentum 3m -30% (congelado) · Caída -19% (muy barato, solo si la empresa es buena)
+Comprar entre $30.80 y $31.33 · Si baja de $21.51 arrancar · Meta $38.19 · Premio 0.8 (premio flojo) por cada $1 en riesgo
+
+**Noticias 7d:** 🟢 +1.0 (1) — "Suspensión comercial: estado de suspensión actualizado a las 8:55:00 a. m. ET: reanudación de la cotización: n"
+
+**Síntesis IA:** ✅ Revenue growth +336% (excelente), Margen 67% (premium), Tendencia alcista (sobre SMA20) · ⚠️ Momentum 3m -30% (débil) · 📌 -5
 
 </details>
 
@@ -185,7 +185,7 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +102% (excelente), Margen 33% (premium) · ⚠️ Momentum 3m -51% (débil), Caída fuerte 26% — posible cambio de tendencia · 📌 score +2
+**Síntesis IA:** ✅ Revenue growth +102% (excelente), Margen 33% (premium) · ⚠️ Momentum 3m -51% (débil) · 📌 0
 
 </details>
 
@@ -204,7 +204,7 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Momentum 3m -54% (débil), Caída fuerte 20% — posible cambio de tendencia · 📌 score -18
+**Síntesis IA:** ✅ Revenue growth +78% (excelente), Margen 32% (premium) · ⚠️ Momentum 3m -54% (débil) · 📌 0
 
 </details>
 
@@ -223,7 +223,7 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Momentum 3m -11% (débil) · 📌 score +12
+**Síntesis IA:** ✅ Revenue growth +11%, Margen 16% (saludable) · ⚠️ Momentum 3m -11% (débil) · 📌 0
 
 </details>
 
@@ -242,7 +242,7 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Momentum 3m -39% (débil), RSI 42 (zona baja) · 📌 score +5
+**Síntesis IA:** ✅ Revenue growth +20% (fuerte) · ⚠️ Momentum 3m -39% (débil) · 📌 0
 
 </details>
 
@@ -261,13 +261,13 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Sin rentabilidad neta, Momentum 3m -22% (débil) · 📌 score -1
+**Síntesis IA:** ✅ Revenue growth +73% (excelente), Balance sano (baja deuda) · ⚠️ Momentum 3m -22% (débil) · 📌 0
 
 </details>
 
 ---
 
-## 🔴 OKLO $20.72 `+1.2%` — AVOID (13, -5) · convicción baja
+## 🔴 OKLO $20.72 `+1.2%` — AVOID (18) · convicción baja
 
 *Evitar por ahora.*
 
@@ -278,9 +278,9 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Técnico:** Tendencia: sin dirección clara · RSI 55 (tibio = normal) · Precio +2% sobre su promedio (sano) · Momentum 3m -44% (congelado) · Caída -15% (descuento ideal)
 
-**Noticias 7d:** 🔴 -1.0 (1) — "Fusion Fuel Green anuncia posibles ingresos por regalías vinculados a la realeza neta de retorno de la fundici"
+**Noticias 7d:** sin noticias frescas
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Momentum 3m -44% (débil) · 📌 score +1
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Momentum 3m -44% (débil) · 📌 0
 
 </details>
 
@@ -299,7 +299,7 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 **Noticias 7d:** 🟡 +0.0 (2) — "Reuters cita a un funcionario de defensa estadounidense que dice que la inversión del Pentágono en materiales " / "Suspensión comercial: estado de suspensión actualizado a las 8:55:00 a. m. ET: reanudación de la cotización: n"
 
-**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Momentum 3m -58% (débil), Caída fuerte 28% — posible cambio de tendencia, RSI 38 (sobrevendido — zona de compra) · 📌 score +0
+**Síntesis IA:** ✅ Balance sano (baja deuda) · ⚠️ Momentum 3m -58% (débil) · 📌 0
 
 </details>
 
@@ -309,9 +309,9 @@ Comprar entre $99.63 y $95.09 · Si baja de $75.84 arrancar · Meta $189.88 · P
 
 ## 🎓 Aprende algo hoy
 
-### ¿Qué es un 'gap' y por qué el stop a veces no salva?
+### Stop loss: el seguro de tu billetera
 
-Si una empresa anuncia pésimas noticias después del cierre, la acción puede abrir mañana directamente -20% bajo tu stop: eso es un gap. El stop te vende al precio que exista, no al que soñaste. Es la razón de no concentrar todo en una sola acción ni en un solo sector.
+Es el precio al cual te rindes y vendes para no perder más. Duele, pero un stop de -8% se recupera; una caída de -50% necesita +100% para volver. Por eso cada ficha con señal de compra trae su 'si baja de X, arrancar'.
 
 ---
 
